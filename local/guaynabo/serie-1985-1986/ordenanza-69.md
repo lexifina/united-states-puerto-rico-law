@@ -1,0 +1,305 @@
+# Ordenanza Núm. 69, Serie 1985-1986
+
+NU.me~o 69
+E~tado Lib~e A~oQiado de Pue~to RiQo
+Gobie~no Munieipal de Guaynabo
+A~amblea MuniQipal
+0 R V E N A N Z A
+P~e~entada po~: Admini~t~aQi6n Se~ie 1985-86
+PARA CREAR PARTIVA, HACER TRANSFERENCIA VE CREVITO PARA PAREAR LA
+APORTACION FEVERAL VE UN 75% VE F.E.M.A. ("FEVERAL EMERGENCY
+MANAGEMENT AGENCY"}, PARA LA REALIZACION VE LOS PROYECTOS QUE
+FUERON APROBAVOS.
+Po~ Cuanto
+Po~ Cuanto
+Po~ Cuanto
+POR TANTO
+SeQQi6n J ~a
+F. E. M.A. {" Fe.de.~al Eme~g e.ney Manag eme.nt Ag e.ney")
+ap~ob6 lo~ ~iguiente.~ p~oye.Qto~, mediante un 75% de
+Fonda~ Fe.de.~ale~ pa~e.ado~ eon un 25% de. nondo~
+muniQipale.~, Qomo ~e.~ultado de lo~ dana~ oeu~~ido~
+du~ante la~ lluvia~ aQaeeida~ du~ante el pe.~iodo
+del 4 al 7 de oQtub~e de 7985.
+VESGLOSE VE PROYECTOS APROBAVOS POR F.E.M.A, (ve~
+an.exo) .
+El QO~to tu~al de e~~o~ p~oye.Qto~ a~Qie.nde a
+$730,988.00, de lo~ Quale.~ el gobie.~no muniQipal
+apo~ta~a $32,746.00 y el Gobie~no Fede~al apo~ta~a
+$98,242.00.
+Se haQe neQe~a~io eneQtua~ una t~an~ne~en.Qia de
+Q~edito en e.l p~e.~upue~to vigente y Q~ea~ pa~tida
+pa~a fa ~epa~aQion de nondo~ de ia apo~taQi6n mun~­
+Qipa l .
+ORVENASE POR ESTA HON. ASAMBLEA MUNICIPAL VE
+GUAYNABO, PUERTO RICO , REUNIVA EN SESION ORVINARIA;
+HOY VIA 17 VE ABRIL VE 1986.
+Se auto~iza al Vi~eQto~ d~ Finanza~ de e~te MuniQipio
+a eneQtua~ fa ~iguie.nte t~an~6e.~enQia de Q~edito y
+Q~ea~ fa pa~tida nU.me~o 70.10.1.872-Apo~taQi6 n
+MuniQipal, P~oyeQto~ F.E.M.A., #746-VR-Pue~to RiQo
+(P.A. NU.m. 061-00000 ) , po~ un total de $32,746.00.
+VE LA -PARTIVA:
+Vepa~tame.n~o: A~ig~aeione.~ Ge.ne.~ale~
+P~og~ama : Ot~a~ A~ignaQione.~
+NU.me.~o 70.10.1.861 - Re.~e.~va pa~a Pa~e.o QOn Fonda~
+Fed e.~ ale.~
+TOTAL $32,746.00
+A LA PARTIVA:
+NU.me~o 70.10.1.872- Apo~taQi6n MuniQipal P~oye.Qto
+F.E.M.A.
+NU.me.~o 746-VR-Pue.~to RiQo (P.A. NU.me.~o 061-00000 )
+TOTAL $32,746.00
+
+O~denanza Num. 69 - 2 - S e~i e 1 9 8 5 - 8 6
+Sec.c.i6n 2da
+Sec.c.i6n 3Jta
+Se auta~iza al Vi~ec.tan de Finanza~ de e~te
+Munic.ipio a !levan a la~ lib~o~ de c.ontabilidad
+a ~u c.~ga la~ a~ienta~ c.a~~e~pandiente~ pa~a dan
+c.umplimiento a la~ di~pa~ic.iane~ de e~ta Ondenanza.
+E~ta 0Jtdenanza empeza~a a ~egi~ inmediatamente
+de~pue~ de ~u apnabac.i6n y c.opia de la mi~ma le
+~e~a enviada a la~ 6unc.iona~ia~ e~tatale~ y muni­
+c.ipale~ que c.a~~e~ponda paJta lo~ nine~ de nigon.
+Fue ap~abada panel Han. AlejandJto Cnuz, ]Jt., Alc.alde, el dia J3
+de ab~il de 7986.
+
+( .
+'-
+-. (
+DATE: 8;/ 12/ JO
+r r t1E : 1• : J• : ocr
+FEDERAL E~E~GENCY "ANAGE~EN~ AGENCY
+D~IS/PA~S REPORT ENG: ENGINEERING ANALYSIS
+CONTRACT: 746 ~
+PAGE
+~D: !::t!l-00000 ~PPLZ~:lNT: I'!UNIC!~AL!TY OF GUAYNABO
+SUPPLE11ENT NO.: 0 GRANT CODE: CG
+DSR [ATEGOR'i
+A
+11643 A
+1..-·~ = ._._ . .:. l-'~'
+65:87
+65!88 A
+65190
+653~7
+CD~PLETION
+DATE
+86/0-'!10
+86/04/lC
+OOi(H)/00
+OOi00/00
+36/04/:0
+Sbi04.fl(:
+8610'!10
+86/04/10
+86i0'/10
+86/04i10
+PROJECT IDENT PROjECT i.CCATION
+!,038.00 LANDSLIDE. HATO NEUVO LA BAjiLLA.
+C011~ENT: LANDSLIDE. CALLE LA TORRES HATO NEUVO LA BAjiLLA.
+264.00 LANDSLIDE. HATO NEUVO WARD.
+CO"~ENT: LANDSLIDE. "UNICIPAL RAOD OFF PR 836 HATQ NEUVO WARD LLOS PELLYREA
+SECiOR.
+.(10 CLEAN CULVERT. BERRIOS PARK "AI1EYE.
+C01111ENT: jOSE •EGGIP BERRIOS PARK ~A!1EYE I WARD. CULVERT CLEANING IS ~o : : -:-:NE
+~AINTENANCE. PLUGGING NOT 0~ DISASTER SCOPE NOR 11AGNITUDE. COuR~
+FLOOR SETTLE~ENT NOT DISASTER RELATED BUT IS PRE - DISAS~ER
+CGNDITIGN.LE11EN1' NOT DISASTER RELATED BUT AS PRE-DISASr:: :c:~::-:-~0~,
+• (lO SLIDE RD~OVAL. BARR IO-CANTA GALLO.
+CO~ENT: ~UNICIPALITY ROAD SECTOR-PACO HERNANDEZ BARRIO-CANTA G~~~C. ~~DE~
+t250. NOT ELIGIBLE.
+378.(:0 DEBRIS RE!'!CVAL. SANTA ROSA WARD.
+CQP,fi!ENT: DEBRIS RE"OVAL. r.UN!CIPALITY ROAD. SANTA ~OSA WARD. SECiOR ASli}B/ORG
+(NEAR THE REAL HOUSEl.
+606.00 LANDSLIDE. PRtl K~ 22.8
+CO~"ENT: LANDSLIDE. PR I 1 K" 22.8
+8,377.00 DEBRIS R~OIJAL PAR9UE DEL CARRIBE
+CC""ENT: PARDUE DEL CARRIBE OFF PR 836.
+1.890.00 LANDSLIDE. HATO NEUVO WARD.
+CD""ENT: LANDSLIDE. "UNiti?AL ROAD HATO NEUVO WARD LA BAJILLA SECTOR \NE~~
+LOLAS FOOD-STORE } •
+315.00 LANDSLIDE. CA"AwONES WARD SECTOR.
+CO~~ENT: LANDSLIDE. "UNICIPAL!TY ROAD-CA~ONES WARD SECTDR - ~ALG~A !NEAR OLJ
+4:.8.00 LANDS~!DE. ~A~EYE I ~RD JULIO PRI£~0 SEC.
+:~!'lfi!ENT: L~NDSLIDE. POZO HONDO STI<EET-8EGit.N1~ OF ROAD ~A!-!EYE I ltA~D jJLC
+~i(l£i0 SEC
+2. 0::3. ·)0 LANDS!.. !DE. JULIO PR :iETO SECiDR.
+CD~~~T: ~ANDSLiDE. POZO ~ONDC STREE7-N£AR T~E ~ouSE OF J~~!Q :~::~8 ':~~: J :
+I ~t. JULIO ?RI£i0 SE:iO~.
+
+•
+D~lS/PAAS ~EPO~T ENG: ENGINEE~ING A~ALYSIS
+CJNTRACT: 74o
+ID: Ob l-00(1(10
+SuPPL.ErtENT NO.:
+A.?P~ICANT: "uNIC!PALrTY OF GuAYNABO
+DSR
+b~·-!17
+654lQ
+6542!)
+11720
+5(1254
+b5189
+o~l92
+65326
+65329
+0 GRANT CODE: CG
+CO,.PLETION
+CATEGORY DATE
+A 86i04/10
+~ Bb/04/10
+A 86i0:4/1(1
+CAT A TOTAL ( 14 DSRS)
+c
+c
+r ..
+c
+,..
+1..
+87/04/!0
+87/04/Hl
+87i04/1C
+87/04/10
+00/00/00
+00/00/Q(I
+SAP?ROVED PROJECT IDENT PROJECT LOCAT:~N
+802.00 DEBRI REMOVAL. GLARAGUAO wA~D.
+CO""ENT: ~UNICIPAL ROAD AT GUAwAGUAO WARD LOPEZ CASES •ARt (~0N7E COMuNA~ ; .
+282.00 DEBRI RE"OVAL. HATO NUEVO WARD.
+CO""EHT: ~UNICIPAL RQAD AT HATO NUEVO wARD LAVERINTO SECTO;.
+'Qb.OO DEBRI ~VAl SONADOR~ WARD LA PDLLE~A SECTOR.
+CO"~T: ~NICIPAL ROAD AT SONADORA wARD LA POLLt~A SECTD~.
+16.869.0(1 ELIGIBLE
+12,652.00 751 FEDERAL SHARE
+1,056.00 POT HOLES. ALL N. RDS.
+CO"rtENT: POT HOLES. ALL rtUNICIPAL KOADS. A"ELIA ~ARD SEC70RS: VIEiNA".
+JERUSALE", SAVANA, PONCE DE LEON .. TOTAL COST REDUCED BY 50~ AS
+DA"AGE WAS PARTLY DUE TO A LACK OF "A!NTENANCE.
+3.737.00 E"BK"T FAIL. GUARAGUAO wARD.
+CO""ENT: ~UNICIP &RIDGE GUARAGUAO WARD. SECTOR VILL~ ISLEh~ CAL~: 5.
+1.533.00 ~ASHOUTS. CA~ARONES SECTOR-LALO"A.
+355.00 RD W/OilT RPS. HATO NUEVO WARD.
+CO""ENT: REPAIR ROAD wASHDUT. MUNICIPAL ROAD rlATO ~UtVO ~A~: ~A B~~=~L~ ·
+SECTOR NEAR •sicN• OLD FOLKS HO~f.
+.00 REPAIR RD. CALLE LA TORRES HATO NEUVO "~RD .
+C·OMENT: REPAIR ROAD. POT HOLES. CALLE LA TORRES i¢.iQ NE~\fQ ~~D LA BA J =~-;i
+SECTOR. TOTAL COST HAS BEEN DECLA~ED INELiG~BL~ - AS ~AC~ OF
+"AINTENANCE CONTRIBUTED TO DA"AGE. ~G ~ISASTER S2G~~ ~~~~GES
+APPARENT. DA"AGE .
+. OQ RD wEPAIR. "A"EYE I ~D GILDO HERNA~DEZ SECTOR.
+CO~NT: ~DAD REPAIR. GILDO HE~NAHDEZ STw:£7 ( ~OR~E~LT DC~:~ GJ\Z~~~:
+STREET} rtAKEYE I wARD G!~DO HER~ANDEZ SECTOR. :~~ :\~~;~~~~~ ~S
+iOTAl DA"AGE IS LESS !HAN S250.00
+337 .0(1 wE? AI~ RD. l'IAfi!EYE I itARD JULIO PR IE~O S~C~G;,
+COfitftENT:- Rt?~IR ROAD. POZO HONDO RD. NEAR THE ENt. •tA!IfFE : .:,;.~ ~:.: ... :0 FRI~-:-c
+SEC-OR.
+
+•
+D"IS/PAAS ~EPORT ENG: ~NG:NEERING !NALYS:S
+CONTRACT: 74b
+rD: 061-00000
+SIJPPLE"ENT NC.:
+APP~ICANT: ~UNICIPALIT~ OF GJAYNABO
+(l GRANT CODE: CG
+DSR
+65421
+65523
+65524
+11507
+• •i;"t( \
+~ J. •• .l v
+CDI'!PLETION
+CATEGORY DATE
+c 87/04/1(1
+c 87i04/10
+(10j(l(lj00
+CAT C TOTAL ( 10 DSRSl
+F 87/04/10
+E//04/10
+87/04/10
+tW~IT-~AST !N?Ui IGNORED+
+37/04/10
+11520 F 87/04/10
+11521 87/04/l(i
+87 ... 04il0
+$APPROVED PROJECT IDENT ;wCJECT LDCATION
+765.00 DEBRI wE~GVE LA PALO"A SECTOR.
+CO""ENT: ~UNICIPAL ROAD AT HATO ~uEvD ~ARD ~A PALO"A SECTOR.
+775.00 EriBKr!T FAIL. SORADA ALTA WARD.
+CO~"ENT: "UNICIPAL ROAD ACROSS ~wO" PR 837 Krl 5.2 SCRADA ALTA ~~~D .
+• (10 wASHOUT GLJARAGUAO -.A;(D. VILLA ISLENA SECTOR.
+CDM"ENT: SEE AHACHMENTS. LESS THAN $250.00 THEREFORE NGT .fLZGIFi..E. ~)~~~GES
+EXISTED PRIOR TO INCIDENT ~ERIOD ALSO.
+8,558.00 ELIGIBLE
+6.419.00 7~l ;EDERAL SH~RE
+327.00 PIPE CLEANING 80. GUARAGUO, GUAYNABO.
+CJ""ENT: CONCRETE ?IPES CLEANING. PARCELAS LOPEZ CASES. BC. GUARAGGO.
+GUAYNABO.
+7.757.00 CLOGGED SEWE~. ~uNIC!PALITY OF GUAYNAPO.
+CO~"ENT: ~ELIA WARD. SECTOR VIETNAU AHD SECTOR JERUSALE". ESTI~~TED COSTS
+REDUCED BY SOI AS Ii APPEARS THE~E WAS SO~E SAND AND DEBRIS IN ~~E
+·sTOR!'! SYSTEP! PRIOR TO 1()/4/BS.
+631.00 CULVERT CLEAN VI£TOR BRAEGGER ST.
+·ccl'fP!ENT: URB. inCTGR BRAE-GGER SiREfi ~0. 8 GUANABC P.R. APPL!C;;r~-:- il1GJLD
+SUB~IT PAYROLL AND OTHEft DOCU"ENTATIOH SMOW!~G ACi~AL c:s:s.
+600.00 CLOGGED SEWER !'fUN. OF GUAYANABO.
+CO""ENT: P!AwTA ORTIZ ST. SECTOR LAS PARCELAS. GUAYNABO. P.R. ESTI"AiED :DST
+OF CLEAN·ING PIPES REDUCED BY 501 AS THERE IS EviDENCf SD~E SAND AND
+GRAVEL ACCUP!ULATED PRIOR 10/4/85.
+788.00 CLC~GED SE~~. "UN. OF GuAY~ABO.
+CO~NT: SANTA ROSA 11, SECTOR EL HOYO GUAYNABO. P.K. APPLICANT SHGULD
+FUfoi:Sn PAYROLL AND OiHE~ DOCU,ENiATION OF ACTUAL COSi.
+47S.OO PIPE CLNING 2-uJtB SAA!A PAULA GUAYMABO.
+30(1.00 SEWEK CL~It(:
+
+•
+D~IS/PAAS wE?Owi ENG: ENG!NEEwiNG ~NALYSIS
+CCN7RAC7: 746
+ID: 061-00000
+SuPPL.E,.ENi NO.:
+APPLICANT: "UNIClPALITV OF GUAY~ABO
+0 GRANT CODE: CG
+CQ~PLEiiON
+DSR CATEGORY DATE SAP PROVED PROJECT IDENT P~OJECT LOCATION
+7(1391 F 00/(10/00 .00 llfljN!ClPALiTY OF GUAYNABO.
+CO~"ENT: FINAL DSR. NO FU~THER DA,.AGE UNDE~ CAT F.
+CAT F TOTAL { 8 DSRS) 10.878.00 ELIGIBLE
+8,159.00 751 FEDE~OL SHAW£
+9.4.683.00 FIELD EROSION ~UN. P~R~ WARD SECTOR YUYO.
+COrlf•Et.T: "A~EY II ~UNICIPAL ?ARK ~A"EY II i-iARD SECTOR YUYC •
+65325 G 00/00/00 • 00 LIGHT POLE SPi "A,.EYE I BALL PARK.
+I
+CO""ENT: LIGHT POLE SUPPORT. "AftEYE I-BALL PARK BD. ftA"EYE I ON ?R 835 ~"
+1.8. THIS DSR IS NOi ELIGIBLE. IT IS NOT AN I"ENENT THREAT TO HEA.LT~
+OR SAFETY. CONDITION EXISTED PRIOR TO INCIDENT PERIOD.
+7VYYYYtP ------9
+CAT G TOTAL ; 2 ~SRS} 94,683.00 ELIGIBLE
+7~.t12.00 751 FEDERAL SHARE
+3RAND TGTAL: ~ CATEGORIES
+34 DSRS 130.988.00 ELIGIBLE
+98.242.00 751 FEDERAL SHARE
+GENE~AL :o"~ENTS: APPROVED AS A CATEGORICAL GRANT •
+. ,;:~:FlED BY: ~ .
+AFFROVED BY: \iz ")
+~---~~
+STEf RECOVERY "ANAGER
+DATE: _______ l -~~-~~------------------
+GOvEi<~ORJS AUT~OR!ZED REPRESENTATI!tE
+D~~E:
+
+Estado Libre Asociado de Puerto Rico
+Gobierno Municipal de Guaynabo
+Asamblea Municipal
+CERTIFICACION
+YO, SRA. ASUNCION CASTRO DE LOPEZ, Secret aria de la .Honorable Asamblea Municipal de Guaynabo, Puerto Rico, por medio de la presente certifico que la que ar1tececle es un copia fiel y exacta de la Ordenanza Num. 69, Serie 1985-86, aprobada por la Asamblea en su sesi6n ordinaria del dia 17 de abril de 1986.
+CERTIFICO, ADEMAS, que la misma fue aprobada por unanimidad de los miem-bros presentes en dicha sesi6n, los Hons. Luis A. Berrios Perez, Gladys Rodriguez de Mufiiz, Miguel M. Matos, Juan Fuentes Rodriguez, Adolfo Aviles Medina, Jose M. Cuevas Garcia, Zoraida Melendez de Aguayo, Adrian Martinez Maldonado, Nelson A. Miranda Hernandez, Milagros Pabon, Rafael Pesquera Cantellops, Lillian Jimenez de Irizarry, Francisco Nieves Figueroa, Jaime E. Zequeira Ron1an y Maggie Gines de Soto.
+Fue aprobada par el Honorable Alcalde, Alejandro Cruz, Jr., el d!a 28 de abril de 1986.
+EN TESTIMONIO DE TODO LO CUAL, libra la
+presente certificaci6n bajo mi firma y el sella
+oficial del Municipio de Guaynabo, Puerto Rico,
+a los ventiocho dias del mes de abril del afio mil
+novecientos ochenta y seis.
+I
+~~-u_~·
