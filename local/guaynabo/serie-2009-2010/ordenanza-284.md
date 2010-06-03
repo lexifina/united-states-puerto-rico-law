@@ -1,0 +1,178 @@
+# Ordenanza Núm. 284, Serie 2009-2010
+
+ESTADO LIBRE ASOCIADO DE PUERTO RICO
+GOBIERNO MUNICIPAL A UTONOMO DE GUA YNABO
+LEGISLATURA MUNICIPAL
+O R D E N A N Z A
+Numero 284 Serie 2009-2010
+Presentada por: Administracion
+PARA DECLARAR LA NECESIDAD Y UTILIDAD  PUBLICA  Y AUTORIZAR AL
+HONORABLE ALCALDE DEL MUNICIPIO DE GUAYNABO O EL FUNCIONARIO QUE
+EL DESIGNE, A QUE A NOMBRE Y EN REPRESENTACION DEL MUNICIPIO DE
+GUAYNABO COMPAREZCA EN ESCRITURA PUBLICA, ADQUIRIENDO MEDIANTE
+COMPRA DIRECTA, PERMUTA  O  POR EL PROCEDIMIENTO JUDICIAL DE
+EXPROPIACION FORZOSA UNA ESTRUCTURA DE JOSEFINA GONZALEZ ACEVEDO
+Y/O CUALQUIER OTRA PARTE CON INTERES, LOCALIZADA EN LA CALLE A #39,
+PARCELA W-059, DE LA COMUNIDAD VIETNAM, SECTOR AMELIA, DEL BARRIO
+PUEBLO VIEJO, DEL MUNICIPIO DE GUAYNABO, PUERTO RICO.
+POR CUANTO: JOSEFINA GONZALEZ  ACEVEDOY/0  CUALQUIER OTRA PARTE
+CON INTERES son duenos de una estructura que ubica en la Calle A
+#39, Parcela W-059, de la comunidad Vietnam, Sector Amelia, del Barrio
+Pueblo Viejo, Guaynabo, Puerto Rico.
+POR CUANTO:  El  Municipio de Guaynabo tiene interes en adquirir dicha propiedad para
+la realizacion de proyectos de mejoras contenidos en el Plan de Area de
+la PR-165,  de mejoras viales, de infraestructura, de vivienda, de
+facilidades recreacionales, de desarrollo  comereial,  urbano y  turistico  del
+Frente Maritimo  de Amelia.
+POR CUANTO: Dicha propiedad fue valorada por el Tasador General Certificado Ing.
+Rafael A. Domenech, Jr. licencia numero 33CG, licencia de Puerto Rico
+#275EPA en SETENTA Y CINCO MIL SEISCIENTOS DOLARES
+($75,600.00), que se desglosa en TREINTA Y CINCO MIL
+NOVECIENTOS DOLARES ($35,900.00) correspondiente a la
+estructura y TREINTA Y NUEVE MIL SETECIENTOS DOLARES
+($39,700.00) por el terreno de la parcela W-059.
+POR CUANTO: Es requisito indispensable de Ley para que esta Legislatura autorice al
+Alcalde del Municipio de Guaynabo o al funcionario que el designe, a
+comparecer mediante escritura publica, cuando la transaccion sea
+mediante compra directa, y de no poder efectuarse dicha negociacion,
+continuar con los procedimientos de expropiacion forzosa, con el fin de
+efectuar la ya mencionada transaccion por la suma de TREINTA Y
+CINCO MIL NOVECIENTOS DOLARES ($35,900.00) correspondiente
+a la estructura y de ser necesario la adquisicion del terreno de la Parcela
+W-59 por TREINTA Y NUEVE MIL SETECIENTOS DOLARES
+($39,700.00) todo redondeado a SETENTA Y CINCO MIL
+SEISCIENTOS DOLARES ($75,600.00) segun tasacion de 28 de mayo
+de 2010 la cual fue revisada y aprobada por el tasador revisor, Raimundo
+Marrero, tasador profesional, licencia de Puerto Rico #EPA 780, por
+informe de 3 de junio de 2010 conforme el Articulo X del Reglamento
+numero 7220, "Reglamento Para Establecer  Guias  y Procedimientos en la
+Preparacion de Informes de Valoracion y Estudios de Mercado para la
+Adquisicion, Disposicion y Arrendamiento de Bienes Inmuebles a ser
+Dedicados para Fines Publicos" aprobado el  12 de septiembre de 2006 en
+
+Ordenanza Num. 284 2 Serie 2009-2010
+virtud de la Ley del Centro de Recaudacion de Ingresos Municipales
+(CRIM), Ley Num. 83 de 30 de agosto de 1991, segun enmendada. Dicho
+articulo dispone que todo informe de valoracion de las Agencias y los
+Municipios que cuenten con tasadores propios o que otorguen un contrato
+de servicios profesionales que no sea preparado por el CRIM,  podra
+someterse a un Tasador Revisor, distinto al que lo preparo, para su
+eventual aprobacion o rechazo; de no contar la agencia o Municipio con
+un Tasador Revisor o un Comite Revisor, el Informe de Valoracion debera
+enviarse al  CRIM  para su aprobacion o rechazo.
+POR TANTO: ORDENASE POR ESTA LEGISLATURA MUNICIPAL DE
+GUAYNABO, PUERTO RICO, REUNIDA EN SESION
+EXTRAORDINARIA, HOY DIA 30 DE JUNIO DE 2010.
+Seccion Ira.:  Declarar, como por la presente se declara, ser de interes publico la
+adquisicion de la propiedad que mas adelante se describe y autorizar,
+como por la presente se autoriza, al Honorable Alcalde del Municipio de
+Guaynabo o al funcionario que el designe, a comparecer en escritura
+publica cuando la transaccion sea mediante compra directa o permuta y
+de no poder efectuarse dicha negociacion, continuar con los
+procedimientos de expropiacion forzosa, a nombre y en representacion
+del Municipio de Guaynabo, adquiriendo de JOSEFINA GONZALEZ
+ACEVEDO Y/O  CUALQUIER OTRA PARTE CON INTERES, la
+propiedad que se describe a continuacion:
+Estructura construida en madera techada en madera y zinc.
+Segun el tasador se realizo una inspeccion a la vivienda y se  estimo  la
+calidad de construccion, la condicion y el mantenimiento que se le brinda
+a la vivienda. Segun la inspeccion se pudo observar que la unidad de
+vivienda tiene paredes de madera, ventanas de aluminio del tipo Miami y
+puertas de madera. Basado en las medidas levantadas en la inspeccion de
+la propiedad, las areas aproximadas de estructura es de 750 pies
+cuadrados, tiene un area de balcon de aproximadamente 170 pies
+cuadrados. (No consta inscrita en el Registro de la Propiedad.)
+La antes descrita estructura ha sido valorada en TREINTA Y CINCO
+MIL NOVECIENTOS DOLARES ($35,900.00) y ubica en una parcela
+de terreno que se describe:
+URBANA: Parcela marcada con el numero 29 en el piano de parcelacion
+de la comunidad rural Vietnam del Barrio Pueblo Viejo del termino
+municipal de Guaynabo, con una cabida superficial de  515.25  metros
+cuadrados. En lindes por el NORTE, con la parcela numero W-220 de la
+comunidad; por el SUR, con la Calle B de la comunidad; por el ESTE,
+con la parcela  W-210  de la comunidad; y por el OESTE, con la Calle A
+de la comunidad. Se segrega de la finca 212 propiedad del Municipio de
+Guaynabo.
+El terreno antes descrito ha sido valor ado en TREINTA Y NUEVE MIL
+SETECIENTOS DOLARES  ($39,700.00)
+Josefina Gonzalez Acevedo, adquirio la anteriormente descrita estructura
+por Cesion segun surge de documento privado otorgado el 10 de febrero
+de 2010 bajo el testimonio numero 4745 ante el Notario Rafael F. Serrano
+Quihones.
+
+Ordenanza Num. 284 3 Serie 2009-2010
+Seccion 2da.:
+Seccion 3ra.  :
+Seccion 4ta.:
+Autorizar, como por la presente se autoriza, al Honorable Hector  O 'Neill
+Garcia, Alcalde del Municipio de Guaynabo y/o al funcionario que el
+designe, a efectuar la ya mencionada compraventa mediante compra
+directa o por el procedimiento judicial de expropiacion forzosa por el
+precio de TREINTA Y CINCO MIL NOVECIENTOS DOLARES
+($35,900.00) correspondiente a la estructura y de ser necesario la
+adquisicion del terreno de la  /Parcela W-59 por TREINTA Y NUEVE
+MIL SETECIENTOS DOLARES ($39,700.00) todo redondeado a
+SETENTA Y CINCO MIL SEISCIENTOS DOLARES ($75,600.00)
+conforme a la tasacion realizada y la correspondiente aprobacion por el
+Tasador Revisor, Raimundo Marrero de fecha 3 de junio de  2010.
+Se autoriza ademas, al Honorable Hector O'Neill Garcia, Alcalde del
+Municipio de Guaynabo pagar cualquier cantidad adicional que en su dia
+determine el Tribunal de Expropiaciones sobre este caso.
+Autorizar, como por la presente se autoriza, a la Directora del
+Departamento de Finanzas del Municipio de Guaynabo a llevar a los
+libros de contabilidad a su cargo los asientos correspondientes para dar
+cumplimiento a las disposiciones de esta Ordenanza.
+Esta ordenanza, por ser de caracter urgente, comenzara a regir
+inmediatamente despues de su aprobacion y copia de la misma sera
+enviada a los funcionarios estatales y municipales que corresponda para
+los fines de rigor.
+Secretaria
+Fue aprobada por el Honorable Hector O'Neill Garcia, Alcalde, el dia  j de julio de 2010.
+Alcalde
+
+o
+a
+O ...
+is
+o
+O
+i—i <^
+O
+s
+to
+e
+o
+Co -M
+3 i
+o
+w
+^ vS  ^  <o
+E
+ill
+si
+.3
+<1
+f
+O
+a
+I
+si
+8
++3
+OA
+« 1
+00
+00
+so
+©
+VS
+©
+©
+T R
+H
+©
+8
+Si a
+ffi
+J3
+oo oo
