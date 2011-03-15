@@ -1,0 +1,160 @@
+# Ordenanza Núm. 112, Serie 2010-2011
+
+ESTADO LIBRE ASOCIADO DE PUERTO RICO
+GOBIERNO MUNICIPAL A UTONOMO DE GUA YNABO
+LEGISLATURA MUNICIPAL
+ORDENANZA
+Número 112 Serie 2010-2011
+Presentada por: Administración
+PARA DECLARAR LA NECESIDAD Y UTILIDAD PÚBLICA Y AUTORIZAR AL
+HONORABLE ALCALDE DEL MUNICIPIO DE GUAYNABO  O  EL FUNCIONARIO QUE
+EL DESIGNE, A QUE A NOMBRE Y EN REPRESENTACIÓN DEL MUNICIPIO DE
+GUAYNABO COMPAREZCA EN ESCRITURA PÚBLICA, ADQUIRIENDO MEDIANTE
+COMPRA DIRECTA, PERMUTA  O  POR EL PROCEDIMIENTO JUDICIAL DE
+EXPROPIACIÓN FORZOSA UNA PROPIEDAD DE TONY DE JESUS  Y/O  CUALQUIER
+OTRA PARTE CON INTERÉS, LOCALIZADA  EN  LA CALLE  BU17,  PARCELA VT-60, DE
+LA COMUNIDAD VIETNAM, SECTOR AMELIA, DEL BARRIO PUEBLO VIEJO, DEL
+MUNICIPIO DE GUAYNABO, PUERTO RICO.
+POR CUANTO: TONY DE JESUS  Y/O  CUALQUIER OTRA PARTE CON INTERÉS
+son dueños de una propiedad que ubica en la Calle B  #17,  Parcela VT-60,
+de la comunidad Vietnam, Sector Amelia, del Barrio Pueblo Viejo,
+Guaynabo, Puerto Rico.
+POR CUANTO: El Municipio de Guaynabo tiene interés en adquirir dicha propiedad para
+la realización de proyectos de mejoras contenidos en el Plan de Area de
+la PR-165, de mejoras viales, de infraestructura, de vivienda, de
+facilidades recreacionales, de desarrollo comercial, urbano y turístico del
+Frente Marítimo de Amelia.
+POR CUANTO: Dicha propiedad fue valorada en SETENTA Y CINCO MIL
+SEISCIENTOS DOLARES ($75,600.00) por el Tasador General
+Certificado, Ing. Rafael A. Domenech, Jr., licencia número 33CG, licencia
+de Puerto Rico número  275EPA.
+POR CUANTO: Es requisito indispensable de Ley para que esta  Legislatura  autorice al
+Alcalde del Municipio de Guaynabo o al funcionario que él designe, a
+comparecer mediante escritura pública, cuando la transacción sea
+mediante compra directa, y de no poder efectuarse dicha negociación,
+continuar con los procedimientos de expropiación forzosa, con el fin de
+efectuar la  ya mencionada transacción por la suma de SETENTA Y
+CINCO MIL SEISCIENTOS DOLARES ($75,600.00)  según  tasación de
+1 de septiembre de 2010 la cual fue revisada y aprobada por el tasador
+revisor, Raimundo Marrero, tasador profesional,  licencia,  de Puerto Rico
+EPA número 780, por informe de 17 de febrero de 2011 conforme el
+Artículo X del Reglamento número 7220, 'Reglamento Para Establecer
+Guías y Procedimientos en la Preparación de Informes de Valoración y
+Estudios de Mercado para la Adquisición, Disposición y Arrendamiento
+de Bienes Inmuebles a ser Dedicados para Fines Públicos" aprobado el
+12 de septiembre de 2006 en virtud de la Ley del Centro de Recaudación
+de Ingresos Municipales (CRIM), Ley Núm. 83 de 30 de agosto de  1991,
+según enmendada. Dicho artículo dispone que todo informe de  valoración
+de las Agencias y los Municipios que cuenten con tasadores propios o que
+otorguen un contrato de servicios profesionales que no sea preparado por
+el CRIM, podrá someterse a un Tasador Revisor, distinto al que lo
+preparó, para su eventual aprobación o rechazo; de no contar la agencia
+o Municipio con un Tasador Revisor o un Comité Revisor, el Informe de
+Valoración deberá enviarse al CRIM para su aprobación o rechazo.
+
+Ordenanza Núm. 112 2 Serie  2010-2011
+POR TANTO: ORDÉNASE POR ESTA LEGISLATURA MUNICIPAL DE
+GUAYNABO, PUERTO RICO, REUNIDA EN SESIÓN ORDINARIA,
+HOY, DIA  7  DE MARZO DE 2011.
+Sección Ira.:  Declarar, como por la presente se  declara  ser de interés público la
+adquisición de la propiedad que más adelante se describe y autorizar,
+como por la presente se autoriza, al Honorable Alcalde del Municipio de
+Guaynabo o al funcionario que el designe, a comparecer en  escritura
+pública cuando la transacción sea mediante compra directa o permuta y
+de no poder efectuarse dicha negociación, continuar con los
+procedimientos de expropiación forzosa, a nombre y en representación
+del Municipio de Guaynabo, adquiriendo de TONY DE JESUS  Y/O
+CUALQUIER OTRA PARTE CON INTERÉS , la propiedad que se
+describe a continuación:
+"URBANA: Solar número VT-60, según plano de inscripción del
+proyecto de solares denominado Vietnam, radicado en la zona urbana
+del término municipal de Guaynabo, Puerto Rico. Dicho solar tiene un
+área de 184.93 metros cuadrados y colinda por el Norte, con la Calle B
+de la comunidad Vietnam; por el Sur, con  el  solar VT 61de la
+comunidad Vietnam; por el Este, con  el  solar VT 386 de la comunidad
+Vietnam; y por el Oeste, con la Calle S de la comunidad Vietnam."
+Consta inscrita a favor de Carmen Orona Correa  al  folio 150 del tomo
+748, finca número 29,359 del Registro de la Propiedad de Guaynabo.
+Número de codificación 040-093-817-01.
+Ubica en dicha parcela una estructura residencial construida en
+hormigón reforzado y bloques de una planta.
+No se permitió la entrada a la propiedad donde enclava la estructura de
+una planta, la  cual  aparenta ser una unidad de vivienda. La inspección
+que se realizó fue desde la Calle "B" de acceso. Con ¡as limitaciones
+antes indicadas, se estimó la calidad de construcción, la condición y el
+mantenimiento que se le brinda a la unidad de vivienda, basado en su
+apariencia exterior. Se asume que la unidad esté en condiciones
+aceptables en su parte interior, se desconoce cuál es la subdivisión que
+existe en la misma.
+Desde la inspección exterior se pudo observar que la unidad de vivienda
+de una planta tiene paredes de hormigón reforzado y bloques, un área
+de balcón y un área de garaje, la cual está techada en madera y  zinc.
+Basado en el plano de adquisición preparado por el Agrimensor Enrique
+Reyes Torres, licencia  7191,  el área aproximada de vivienda de  la
+estructura es de aproximadamente 882 pies cuadrados. Además, tiene un
+área de balcón de aproximadamente 40 pies cuadrados y un área de
+garaje techada en madera y zinc de 440 pies cuadrados. Otras Mejoras:
+Verja en hormigón, bloques y rejas, con un portón de rejas.
+Sección 2da.: Autorizar, como por la presente se autoriza, al Honorable Héctor O'Neill
+García, Alcalde del Municipio de Guaynabo y/o al funcionario que él
+designe, a efectuar la ya mencionada compraventa mediante  compra
+directa o por el procedimiento judicial de expropiación forzosa por el
+precio de SETENTA Y CINCO MIL SEISCIENTOS DOLARES
+($75,600.00) conforme a la tasación realizada y  la  correspondiente
+aprobación por el Tasador Revisor, Raimundo Marrero de fecha 17 de
+febrero de 2011.
+
+Ordenanza Núm.  112 3 Serie 2010-2011
+Sección 3ra. :
+Sección 4ta.:
+Se autoriza, además, al Honorable Héctor  O'Neill  García, Alcalde del
+Municipio de Guaynabo pagar cualquier cantidad adicional que en su día
+determine el Tribunal de Expropiaciones sobre este caso.
+Autorizar, como por la presente se autoriza,  a  la Directora del
+Departamento de Finanzas del Municipio de Guaynabo a llevar a los
+libros de contabilidad  a  su cargo los asientos correspondientes para dar
+cumplimiento a las disposiciones de esta Ordenanza.
+Esta ordenanza, por ser de carácter urgente, comenzará a regir
+inmediatamente después de su aprobación y copia de la misma será
+enviada a los funcionarios estatales y municipales que corresponda para
+los fines de rigor.
+Presidente
+Fue aprobada por el Honorable Héctor O'Neill García, Alcalde, el  día de marzo de  2011.
+
+Estado Libre Asociado de Puerto Rico
+Municipio  Autónomo  de Guaynabo
+LegisCatura MunicipaC
+flntonio Luis Soto Torres
+Presidente
+CERTIFICACION
+TO, SRA. ASUNCION CASTRO UE  LOREZ, Secretada  de ía Legisíatura
+Municipaí de Quaynabo,  Ruerto  Rico, por medio de ía presente certifico que ía que
+antecede es  una copia fieí y eT^acta  de  ía Ordenanza  Núm. 112, Serie 2010-2011,
+aprobada por ía Legisíatura 9dunicipaí de Quaynabo, Riuirto  Rico, reunida en Sesión
+ordinaria deí día 7 de  marzo de 2011.
+CERTIFICO, ADEMAS,  que  ía misma  fue aprobada  por mayoría
+miembros presentes en dicfui sesión, ios Ríons.
+de ios
+Antonio Luis Soto Torres
+Juanita Lebrón Román
+Sara Nieves Díaz
+Carmen Báez Fagan
+Luis Caríos Maldonado Fadiíía
+Caríos Juan Áívarez Qonzáiez
+Ramón Ruiz Sánchez
+Caríos M. Santos Otero
+Andrés Rodríguez Rivera
+Quiííermo Urbina Machuca
+Miguel Negron Rivera
+Esther Rivera Ortiz
+Aída Márquez Ibáñez
+Voto en  contra de ios ÍHons.
+Ornar Líópiz Burgos Juan Berríos Arce
+Fue aprobada por eí Hon.  Héctor O'Neiíí  Qarcía,  Alcaide, eí día  15 de
+marzo de  2011.
+ENTESTIMONIO UE  TODO LO CUAL, íibro ía presente certificación bajo
+mi firma y eí seíío oficiai de esta municipaíidad de Quaynabo, Ruerto  Rico, eí día 15
+de í mes de marzo de 2  011.
+Secretaria Legisíatura Municipaí1
+EO.  Efe  7885 CSaynabo, Ffierto Rico 00970/ Tel. 787-720-4040 ext.2207 Fax 787-287-1058
+"Forjmdo (Nuestro Enturo"
