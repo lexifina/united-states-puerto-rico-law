@@ -1,0 +1,225 @@
+# Ordenanza Núm. 26, Serie 2026-2027
+
+GOBIERNO DE PUERTO RICO
+MUNICIPIO AUTONOMO DE GUAYNABO
+LEGISLATURA MUNICIPAL
+ORDENANZA
+Ordenanza Numero: 26 Serie: 2026-2027
+(Proyecto NUm.49)
+Presentada por: Administracién
+PARA DECLARAR LA NECESIDAD Y UTILIDAD PUBLICA, ASI COMO PARA AUTORIZAR AL ALCALDE
+DEL MUNICIPIO AUTONOMO DE GUAYNABO, O AL FUNCIONARIO QUE ESTE DESIGNE, QUE, A
+NOMBRE Y EN REPRESENTACION DEL MUNICIPIO AUTONOMO DE GUAYNABO, COMPAREZCA
+EN ESCRITURA PUBLICA, O ADQUIRIENDO MEDIANTE COMPRA DIRECTA O POR EL
+PROCEDIMIENTO JUDICIAL DE EXPROPIACION FORZOSA, UNA ESTRUCTURA PROPIEDAD DE
+JORGE MERCADO CORTES O DE CUALQUIER OTRA PARTE CON INTERES, QUE UBICA EN TERRENO
+DE LA AUTORIDAD DE CARRETERAS Y TRANSPORTACION EN LA CARRETERA PR-173, KM. 31.6,
+COMUNIDAD “LOS TORRES”, TERMINO MUNICIPAL DE GUAYNABO, PUERTO RICO; Y PARA
+OTROS FINES RELACIONADOS.
+POR CUANTO: La Ley de 107-2020, segun enmendada, conocida como el Cédigo
+Municipal de Puerto Rico, reconoce que los gobiernos municipales son
+las entidades de servicio publico mds cercanas a la ciudadania.
+Amparado en ello, dicho Cédigo declara politica publica la delegacién
+de poderes del gobierno ceniral en favor de los gobiernos municipales
+permitiéndoles a estos ejercerlos de manera que les permite sustentar el
+desarrollo y mantenimiento de todo tipo de infraestructura dentro del
+término municipal.
+POR CUANTO: En cumplimiento con dicha politica publica, el Cdédigo Municipal
+reconoce a los gobiernos municipales el poder de expropiacidén forzosa.
+En su Articulo 1.008, el Cédigo Municipal instrumenta la facultad del
+gobierno municipal de adquirir propiedades al amparo de la Ley 12-
+1903, segun enmendada, conocida como la Ley General de
+Expropiacién Forzosa, que permite al Estado expropiar una propiedad
+privada con el propésito de destinarla a un fin pUblico de mayor peso
+que el interés propietario particular.
+POR CUANTO: Los procesos al amparo de la Ley General de Expropiaciones, asi como
+del Cdédigo Municipal requieren el avalUo de la propiedad para
+establecer su justo valor y el cumplimiento con el debido proceso de ley.
+POR CUANTO: La responsabilidad del desarrollo, conservacién y modernizacién de la
+red vial en Puerto Rico recae principalmente en el Departamento de
+Transportacién y Obras PUblicas (DTOP) y en la Autoridad de Carreteras
+y Transportaci6n de Puerto Rico (ACT). DTOP establece la politica publica
+y administra el mantenimiento centralizado del sistema vial estatal en
+toda la isla. Por su parte, ACT ejecuta la planificacién, construccién,
+reconstrucci6n y otros proyectos de autopistas, puentes y vias
+principales. Por tanto, la ACT, a fin de cumplir con su responsabilidad,
+puede concretar acuerdos para brindar apoyo para la conservacién,
+reparaci6n y modernizacién de las vias pUblicas por carreteras y puentes
+en mal estado.
+POR CUANTO: Habiéndose identificado el estado precario del puente existente que
+permite el acceso a la Comunidad “Los Torres”, mediante Acuerdo
+Colaborativo para la construccién del Puente en la Comunidad “Los
+Torres”, el Municipio Aut6nomo de Guaynabo (en adelante Municipio) y
+la ACT han acordado que la corporacidén publica realice la planificacién
+y construccién de un puente temporero en lo que culmina la
+construcci6n, asi como la construccién de un conector vial que incluird
+Un puente desde la carretera estatal PR-173, Km. 31.6 para accesar la
+referida comunidad. Esta obra permanente vial resulta indispensable
+debido al estado de avanzado deterioro que tiene el puente actual, el
+cual constituye un riesgo serio e inminente pues el estado estructural del
+puente afecia de manera directa la calidad de vida y la movilidad de
+todos los residentes de la zona, presentando un perjuicio colectivo para
+la Comunidad “Los Torres”.
+POR CUANTO: A petici6n de la Administraci6n Municipal y al amparo del Acuerdo
+Colaborativo de Transferencia de Fondos para la construccién del
+
+Ordenanza Numero 26, Serie 2026-2027
+POR CUANTO:
+POR CUANTO:
+POR CUANTO:
+POR CUANTO:
+POR TANTO:
+Secci6n 1ra.:
+Seccidn 2da::
+Puente en la Comunidad “Los Torres” se ha iniciado el Proyecto AC-
+240113 (en adelante el Proyecto).
+La ACT manifesté tener la capacidad para atender la peticién del
+Municipio y realizar el Proyecto incluyendo todos los estudios necesarios,
+el diseno del conector, asi como del puente temporero, obtener todos
+los permisos, realizar toda la construccién del puente temporero y del
+conector, asi como todas las demds obras dirigidas a establecer la
+nueva infraesiructura vial hacia la Comunidad “Los Torres”.
+El Municipio se encargard de las expropiaciones y demoliciones de
+estructuras y utilidades existentes que sea necesario remover para
+realizar el Proyecto. Igualmente, el Municipio realizard los realojos
+necesarios sin que ello resulte en cargas econdémicas para la ACT.
+Para llevar a cabo el Proyecto, se ha determinado que es necesario
+adquirir una (1) estructura, identificada como la estructura numero 1,
+ubicada en la parcela numero 003-01 del Proyecto, y es propiedad de
+JORGE MERCADO CORTES O CUALQUIER OTRA PARTE CON INTERES.
+Es requisito de ley que el Alcalde solicite la aprobacién de la
+expropiacion por parte de esta Legislatura Municipal habiéndose
+establecido la utilidad publica de las propiedades que deban adaquirirse
+por razon de ser Utiles, necesarias y convenientes a fines pUblicos
+municipales.
+ORDENESE POR ESTA LEGISLATURA MUNICIPAL DE GUAYNABO, PUERTO
+RICO, LO SIGUIENTE:
+Declarar, como por la presente se declara, ser de interés publico, la
+adquisicién de las parcelas que mds adelante se describen, y autorizar,
+como por la presente se autoriza, al Alcalde del Municipio Auttnomo de
+Guaynabo o al funcionario que este designe, a llevar adelante los
+procedimientos de expropiacién forzosa ante el Tribunal de Primera
+Instancia, adquiriendo de JORGE MERCADO CORTES O CUALQUIER OTRA
+PARTE CON INTERES, la estructura identificada como estructura numero 1
+y que ubicada en la el lote 003-01 propiedad de la Autoridad de
+Carreteras en la carretera estatal PR-173, km. 36.1, y que se describe de
+la siguiente manera:
+Estructura NUmero 1
+La Estructura Numero 1 es una estructura de
+almacenaje que solia ser una _ tapiceria y
+actualmente solo se utiliza como almacén en
+condiciones inferiores al promedio. Cuenta con 619.6
+pies cuadrados de espacio abierto a nivel del terreno
+y con un sdtano sin terminar de 256.6 pies cuadrados,
+Ubicado bajo el nivel del terreno y en estado de
+abandono.
+El Grea total de ambas parcelas que serdn objeto de expropiacién han
+sido valoradas en VEINTICINCO MIL CIEN DOLARES ($25,100.00) por el
+Tasador Ismael Isern Sudrez, con Licencia de Ingeniero Civil nUmero
+12209, Licencia como Tasador Certificado nUmero 156 y Licencia de
+Tasador de Bienes Raices numero 684, mediante Informe de Valoracién
+con fecha de efectividad de 13 de agosto de 2026. Dicho Informe fue
+revisado y aprobado por el Tasador Revisor Néstor Algarin, con Licencia
+como Tasador Certificado numero 158 y Licencia de Tasador de Bienes
+Raices numero 650 mediante Revisidn de 23 de septiembre de 2026, en
+cumplimiento con el "Reglamento Para Establecer y Procedimientos en
+la Preparacién de Informes de Valoracién y Estudios Guias de Mercado
+para la Adquisicion, Disposicién y Arrendamiento de Bienes Inmuebles a
+ser Dedicados Para Fines PUblicos", Reglamento numero 7220, aprobado
+el 12 de septiembre de 2006 que permite que un informe de valoracién
+preparado por tasadores bajo contrato de servicios profesionales podrda
+someterse a la evaluacién de un segundo Tasador o Tasador Revisor,
+distinto al que lo prepare.
+
+Ordenanza Numero 26, Serie 2026-2027
+Seccion 3ra.: Segun surge de la Base datos del Centro de Recaudaciones de Ingresos
+Municipales (CRIM) la estructura ubica en un lote que se identifica con
+el catastro numero 171-000-003-34-000 y ha sido notificado por la ACT
+que dicha agencia es propietaria del terreno, por lo que el terreno no
+resulta ser objeto de esta adquisicién pues el proyecto forma parte de la
+infraestructura vial estatal.
+Secci6n 4ta.: Autorizar, como por la presente se autoriza, al Alcalde del Municipio
+Auténomo de Guaynabo o al funcionario que él designe, a efectuar la
+ya mencionada adquisicién mediante compraventa y de no
+concretarse tal transaccién, se autoriza el procedimiento judicial de
+expropiacién forzosa conforme a derecho, adquiriendo de JORGE
+MERCADO CORTES O CUALQUIER OTRA PARTE CON INTERES, la estructura
+descrita en la Seccién Ira. y que ubica en la carretera pr-173, km. 31.6,
+interior, Comunidad “Los Torres”, término municipal de Guaynabo, Puerto
+Rico, segun ha sido detallado en la parte declarativa de la presente
+ordenanza.
+Seccion 5ta.: Autorizar, como por la presente se autoriza, al Alcalde del Municipio de
+Auténomo de Guaynabo a que, si fuera el caso, se pague cualquier
+suma adicional que en su dia pudiera determinar el Tribunal General de
+Justicia, Sala de Primera Instancia.
+Seccion éta.: Autorizar, como por la presente se autoriza, al Alcalde del Municipio de
+Auténomo de Guaynabo o al funcionario que el designe, a efectuar la
+mencionada adquisicidn mediante cualquier negocio  juridico,
+incluyendo la compraventa.
+Secci6n 7ma.: Autorizar, como por la presente se autoriza, a la Directora de la Oficina
+de Gerencia y Presupuesto a certificar que el Municipio Auténomo de
+Guaynabo cuenta con los fondos presupuestados en la cuenta
+01/D20/001.000.000/9360/00 o en cualquier otra cuenta que sea
+autorizado por esia Legislatura.
+Secci6n 8va.: Autorizar, como por la presente se autoriza, a la Directora del
+Departamento de Finanzas del Municipio de Guaynabo, a realizar las
+notas correspondientes en los libros fiscales del Municipio para dar
+cumplimiento especifico a las disposiciones de esta Ordenanza, segun
+se requiera.
+Secci6n 9na.: Esta Ordenanza comenzard a regir inmediatamente después de su
+aprobacidn. y copia de la misma le serd enviada a la Oficina de Servicios
+Legislativos (OSL) de la Asamblea Legislativa, segun lo dispuesto en el
+Articulo 1.045(s) de la Ley NUm.107-2020, seguUn enmendada, asi como a
+toda aquella dependencia gubernamental estatal y/o municipal
+pertinente, para su conocimiento y accién correspondiente.
+Aprobada por la Legislatura Municipal de Guaynabo, Puerto Rico, reunida en Sesién
+, in
+] i
+(Yin, C) / nt 2
+Lillian Amado Sarquella
+Secretaria 4
+cH
+Presidente en funcione
+Aprobada por el Hon. Edward A. O'Neill Rosa, Alcalde, el dia 257_de eth
+de 2026.
+oe
+Edward A. O'Neill Rosa
+Alcalde
+
+Gobierno de Puerto Rico
+Municipio AutOonomo de Guaynabo
+Legislatura Municipal
+CERTIFICACION
+Yo, Lillian Amado Sarquella, Secretaria de la Legislatura Municipal de Guaynabo, Puerto
+Rico, por medio de la presente CERTIFICO que la que antecede es copia fiel y exacta
+de la Ordenanza Numero 26, Serie 2026-2027, intitulada:
+“PARA DECLARAR LA NECESIDAD Y UTILIDAD PUBLICA, AS] COMO PARA AUTORIZAR AL
+ALCALDE DEL MUNICIPIO AUTONOMO DE GUAYNABO, O AL FUNCIONARIO QUE ESTE
+DESIGNE, QUE, A NOMBRE Y EN REPRESENTACION DEL MUNICIPIO AUTONOMO DE
+GUAYNABO, COMPAREZCA EN ESCRITURA PUBLICA, O ADQUIRIENDO MEDIANTE COMPRA
+DIRECTA O POR EL PROCEDIMIENTO JUDICIAL DE EXPROPIACION FORZOSA, UNA
+ESTRUCTURA PROPIEDAD DE JORGE MERCADO CORTES O DE CUALQUIER OTRA PARTE CON
+INTERES, QUE UBICA EN TERRENO DE LA AUTORIDAD DE CARRETERAS Y TRANSPORTACION
+EN LA CARRETERA PR-173, KM. 31.6, COMUNIDAD “LOS TORRES”, TERMINO MUNICIPAL DE
+GUAYNABO, PUERTO RICO; Y PARA OTROS FINES RELACIONADOS”.
+CERTIFICO, ademas, que la misma fue aprobada por la Legislatura Municipal, en la
+Sesi6n Ordinaria del dia 27 de octubre de 2026, con los votos afirmativos de los
+siguientes miembros presentes en dicha sesidén, los honorables:
+Aida M. Marquez lbahez Miguel A. Negrdn Rivera
+Angel L. O'Neill Pérez Niurka Del Valle Colén
+Carlos M. Santos Otero Patricia S. Martinez Reyes
+Gabriel A. Baez Lozada Rafael Ruiz Comas
+Gabriela M. Alonso Ribas Wilma |. Pastrana Jiménez
+Guillermo Urbina Machuca Joaquin Rosado Morales
+Jorge R. Marquina Gonzdlez-Abreu Maria Elena Vazquez Graziani
+Juan Reyes Nieves
+Una posiciédn vacante.
+Fue aprobada por el Hon. Edward A. O'Neill Rosa, Alcalde, el dia 29 de octubre de
+2026.
+En testimonio de lo cual firmo la presente
+certificacién, bajo mi firma y el sello oficial de
+esta municipdlidad de Guaynabo, el dia 29 de
+octubre de 2026,
+MWUMAL Lillian Amado Sar
+Secretaria
+PO Box 7885, Guaynabo, PR 00970 ¢ Tel: (787) 720-4040 Ext. 2208 Fax: (787) 287-1058
