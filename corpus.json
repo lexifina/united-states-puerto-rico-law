@@ -1,0 +1,14 @@
+{
+  "corpus": "us/puerto-rico/acts",
+  "path": "united-states/puerto-rico/acts",
+  "name": "Puerto Rico law: the constitution, the code, session laws, the administrative code, the register, court rules and city codes",
+  "label": "Puerto Rico law",
+  "language": "en",
+  "coverage": "14,300 dated versions of 14,276 files from 1895-05-10 to 2026-12-01: constitution 11 files; code 3 files; session laws 6,726 files, 1895-2026; administrative code 706 files; register 248 files, 1957-2026; court rules 23 files; city codes (1 city) 6,559 files",
+  "history": "in-force",
+  "history_from": "1895-05-10",
+  "record_to": "2026-12-01",
+  "checked_on": "2026-12-01",
+  "in_force_trailer": "In-force",
+  "record_note": "Built by Lexifina's US acquisition run of 2026-11-30 to 2026-12-01: one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)'). 6,635 versions are secondary copies (official source blocked or without a free copy), each labelled."
+}
